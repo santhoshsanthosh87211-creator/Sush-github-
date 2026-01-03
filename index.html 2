@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sunshine Education | Educational Consultancy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1523050853021-eb9e1fef444b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-blue-700">The Sunshine Education</div>
+                <div class="hidden md:flex space-x-8 font-semibold">
+                    <a href="#" class="hover:text-blue-600">Home</a>
+                    <a href="#about" class="hover:text-blue-600">About</a>
+                    <a href="#services" class="hover:text-blue-600">Services</a>
+                    <a href="#contact" class="hover:text-blue-600">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-[500px] flex items-center justify-center text-center text-white">
+        <div>
+            <h1 class="text-5xl font-bold mb-4">Bright Future Starts Here</h1>
+            <p class="text-xl mb-8">Empowering Students Through Expert Educational Guidance</p>
+            <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-3 rounded-full font-bold transition">Consult Now</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12 text-gray-800 underline decoration-blue-500">Our Leadership</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-semibold text-blue-700">B. Gomathi</h3>
+                    <p class="text-gray-500 font-medium">Founder</p>
+                    <p class="mt-4 text-gray-600 italic">"Our mission is to illuminate the path of education for every aspiring student."</p>
+                </div>
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h3 class="text-2xl font-semibold text-blue-700">B. Punnaivanam</h3>
+                    <p class="text-gray-500 font-medium">CEO</p>
+                    <p class="mt-4 text-gray-600 italic">"Leading with excellence to bridge the gap between dreams and top-tier institutions."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-16 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h4 class="text-xl font-bold mb-2">Career Counseling</h4>
+                    <p class="text-gray-600">Finding the right path based on your passion and skills.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h4 class="text-xl font-bold mb-2">College Admission</h4>
+                    <p class="text-gray-600">Guiding you through the application process of top universities.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h4 class="text-xl font-bold mb-2">Scholarship Support</h4>
+                    <p class="text-gray-600">Helping students find and apply for financial aid and grants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-3xl mx-auto px-4 border p-10 rounded-2xl shadow-lg">
+            <h2 class="text-3xl font-bold mb-6 text-center">Contact Us</h2>
+            <form>
+                <div class="mb-4">
+                    <label class="block text-gray-700 mb-2">Name</label>
+                    <input type="text" class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Your Name">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 mb-2">Email</label>
+                    <input type="email" class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Your Email">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 mb-2">Message</label>
+                    <textarea class="w-full p-3 border rounded h-32" placeholder="How can we help you?"></textarea>
+                </div>
+                <button class="w-full bg-blue-700 text-white py-3 rounded font-bold hover:bg-blue-800 transition">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-6 text-center">
+        <p>&copy; 2024 The Sunshine Education. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
